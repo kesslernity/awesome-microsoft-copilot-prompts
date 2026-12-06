@@ -75,6 +75,8 @@ Every collection includes **guardrails** explaining:
 - System limitations and integration notes
 - Golden rules for responsible usage
 
+Optional, paid: if you are handing these collections to several teams as part of a rollout, the [M365 Copilot Deployment Kit](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=category_page&utm_campaign=prompts_repo&utm_content=deployment_kit_category_role_specific), $97, holds 29 field guides, a 90-day rollout roadmap, 10 paste-ready agent templates and a governance checklist. I am the author and the seller.
+
 ---
 
 **Built by [Mathieu Kessler](https://www.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=page_footer)**

@@ -83,6 +83,8 @@ The difference is what happens after the research. Chat hands you a draft and st
 - **Custom skills** — for workflows you run frequently, save the prompt as a custom skill at `/Documents/Cowork/skills/` in OneDrive as a Markdown file. Up to 50 custom skills supported
 - **EU tenants** — Cowork requires Anthropic models enabled. EU/EFTA tenants have Anthropic off by default — admin must enable separately in M365 Admin Center before Cowork is fully functional
 
+Optional, paid: if the question is still whether a workflow should be handed to Cowork at all, [From Decision to Deployment](https://store.kesslernity.com/l/oocxx?utm_source=github&utm_medium=category_page&utm_campaign=prompts_repo&utm_content=decision_to_deployment_category_cowork), $39, is two short books: a 5-question pre-flight check, a use-case scoring matrix and three scripts for saying no, then 12 instruction-block patterns. I am the author and the seller.
+
 ---
 
 *Prompts first tested in Microsoft 365 Copilot Cowork in May 2026, during the Frontier preview that preceded general availability on 16 June 2026. Production use: review all outputs before sending or sharing.*

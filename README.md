@@ -371,6 +371,18 @@ Copilot learns from context. If the first result isn't perfect, provide feedback
 - "Add risk assessment"
 - "Format as a table"
 
+### 5. When a Prompt Does Not Work
+
+Five checks, in this order:
+
+1. **Check which Copilot you are in.** Prompts that read your mail, chats or files need Microsoft 365 Copilot with full Microsoft 365 integration. They will not work in the free Microsoft Copilot web version, ChatGPT or other assistants. The [standalone prompts](prompts/enterprise/standalone-prompts.md) are the ones written for copilot.microsoft.com and Copilot in Edge.
+2. **Check the licence and the admin switch.** Copilot for Security needs its own licence, not included in M365 Copilot. Cowork is off by default until an admin enables it, and EU tenants also need Anthropic enabled. Scheduled prompts need the paid M365 Copilot add-on.
+3. **Fill every placeholder and name the source.** Replace `[TOPIC]`, `[TIMEFRAME]` and the rest, and say which file, thread or period Copilot should read.
+4. **Read "no result" as an answer.** Copilot prefers no result over a guess. Point it at the file or the place the data lives. Drawings, P&IDs and other image-first material need supporting text before Copilot can reason over them.
+5. **Expect a refusal when a prompt judges a person.** Copilot refused a prompt here that sorted named colleagues by tone, calling it an ungrounded employee assessment. Ask about threads and your own commitments instead. Prompts with the same risk carry a warning note.
+
+For answers that look right and are not, the free field guide below has a failure triage table: [Free Copilot Reference Guides](#-free-copilot-reference-guides).
+
 ## 🔥 Most Popular Prompts
 
 1. **360° Relationship Mapper** - Map stakeholder relationships from email patterns
