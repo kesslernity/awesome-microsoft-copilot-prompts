@@ -402,7 +402,7 @@ For answers that look right and are not, the free field guide below has a failur
 
 This repo gives you the prompts. The free field guide covers what a prompt cannot: which Copilot you are actually on, what each feature does, and what to do when an answer comes back wrong.
 
-- 28 reference guides, one per feature
+- 30 reference guides, one per feature
 - A decision map for picking the right Copilot
 - A failure triage table for answers that look right and are not
 - Browser-readable and print-ready
@@ -581,7 +581,7 @@ Built by [Mathieu Kessler](https://linkedin.com/in/mathieukessler).
 
 ## 🔗 Quick Links
 
-- **[Free Copilot Guides](https://www.kesslernity.com/guides?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=quicklinks)** - 28 reference guides, no account required
+- **[Free Copilot Guides](https://www.kesslernity.com/guides?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=quicklinks)** - 30 reference guides, no account required
 - **[LinkedIn](https://linkedin.com/in/mathieukessler)** - Connect with Mathieu
 - **[Kesslernity on LinkedIn](https://www.linkedin.com/company/kesslernity/?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=quicklinks)** - Copilot governance and rollout notes
 - **[X/Twitter](https://x.com/mayeu20)** - Daily AI productivity tips
