@@ -505,7 +505,7 @@ If you are reading this folder, you are probably the person other people ask. Th
 arrive without a title, a budget or anyone to escalate to, and the hard part is rarely the
 prompting.
 
-[The AI Champion's Playbook](https://store.kesslernity.com/l/ryymlf?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=power_users_a) is written for exactly that position. $59, one-time.
+[The AI Champion's Playbook](https://store.kesslernity.com/l/ryymlf?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=power_users_a) is written for exactly that position. $39, one-time.
 
 ---
 

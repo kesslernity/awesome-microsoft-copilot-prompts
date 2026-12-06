@@ -371,6 +371,18 @@ Copilot learns from context. If the first result isn't perfect, provide feedback
 - "Add risk assessment"
 - "Format as a table"
 
+### 5. When a Prompt Does Not Work
+
+Five things to check before you blame the prompt.
+
+1. **Check which Copilot you are in.** Prompts that read your mail, chats or files need Microsoft 365 Copilot with full Microsoft 365 integration. They will not work in the free Microsoft Copilot web version, ChatGPT or other assistants. The [standalone prompts](prompts/enterprise/standalone-prompts.md) are the ones written for copilot.microsoft.com and Copilot in Edge.
+2. **Check the licence and the admin switch.** Copilot for Security needs its own licence, not included in M365 Copilot. Cowork is off by default until an admin enables it, and EU tenants also need Anthropic enabled. Scheduled prompts need the paid M365 Copilot add-on.
+3. **Fill every placeholder and name the source.** Replace `[TOPIC]`, `[TIMEFRAME]` and the rest, and say which file, thread or period Copilot should read.
+4. **Read "no result" as an answer.** Copilot often returns nothing rather than guess. Point it at the file or the place the data lives. Drawings, P&IDs and other image-first material need supporting text before Copilot can reason over them.
+5. **Expect a refusal when a prompt judges a person.** Copilot refused a prompt here that sorted named colleagues by tone, calling it an ungrounded employee assessment. Ask about threads and your own commitments instead. Prompts with the same risk carry a warning note.
+
+For answers that look right and are not, the free field guide below has a failure triage table: [Free Copilot Reference Guides](#-free-copilot-reference-guides).
+
 ## 🔥 Most Popular Prompts
 
 1. **360° Relationship Mapper** - Map stakeholder relationships from email patterns
@@ -390,7 +402,7 @@ Copilot learns from context. If the first result isn't perfect, provide feedback
 
 This repo gives you the prompts. The free field guide covers what a prompt cannot: which Copilot you are actually on, what each feature does, and what to do when an answer comes back wrong.
 
-- 28 reference guides, one per feature
+- 30 reference guides, one per feature
 - A decision map for picking the right Copilot
 - A failure triage table for answers that look right and are not
 - Browser-readable and print-ready
@@ -569,7 +581,7 @@ Built by [Mathieu Kessler](https://linkedin.com/in/mathieukessler).
 
 ## 🔗 Quick Links
 
-- **[Free Copilot Guides](https://www.kesslernity.com/guides?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=quicklinks)** - 28 reference guides, no account required
+- **[Free Copilot Guides](https://www.kesslernity.com/guides?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=quicklinks)** - 30 reference guides, no account required
 - **[LinkedIn](https://linkedin.com/in/mathieukessler)** - Connect with Mathieu
 - **[Kesslernity on LinkedIn](https://www.linkedin.com/company/kesslernity/?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=quicklinks)** - Copilot governance and rollout notes
 - **[X/Twitter](https://x.com/mayeu20)** - Daily AI productivity tips
