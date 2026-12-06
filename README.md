@@ -434,6 +434,12 @@ whole tenant, and what you say to the person who asks whether it read their priv
   automate a workflow at all. Two short books, $39 rather than $48 apart: a 5-question pre-flight
   check, a use-case scoring matrix, a 12-signal red-flag list and three scripts for saying no, then
   12 instruction-block patterns, the 8 named ways those blocks break, and a reusable scaffold.
+- **[The IT AI Stack, $29](https://store.kesslernity.com/l/it-ai-stack?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_it_stack)** if the prompts have landed and the
+  question is now which IT work should stay a prompt, which deserves an agent, and which should
+  never run unattended. 100 IT activities sorted into five operating modes, ten agents built and
+  run on a Microsoft 365 test tenant against pre-calculated answer keys, eleven workflows that put
+  a named person on the decision, and a 30-day sprint. $99 for the organisation licence, which is
+  the same files under internal-use rights with no seat cap.
 - **Above the ladder, one organisation licence each, no seat count:** [System 1: Rollout & Adoption, $299](https://store.kesslernity.com/l/system-1-rollout-adoption?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=system1_paid_block), [System 2: AI FinOps & Process Triage, $449](https://store.kesslernity.com/l/system-2-finops-process-triage?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=system2_paid_block), [System 3: Agent Security, Governance & Continuity, $499](https://store.kesslernity.com/l/system-3-security-governance-continuity?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=system3_paid_block), the [Departmental Pack, $249](https://store.kesslernity.com/l/departmental-pack?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=departmental_pack_paid_block) (the five AI Stacks at organisation edition), or the [Complete Suite, $895](https://store.kesslernity.com/l/complete-enterprise-ai-suite?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=complete_suite_paid_block) with all of it.
 
 ## 🤝 Contributing
