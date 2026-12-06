@@ -451,7 +451,7 @@ A scheduled prompt runs whether or not you are paying attention, which changes w
 costs. Once a prompt runs on a timer and writes to something other people read, it is not a prompt
 any more, it is an agent with no supervision.
 
-[Copilot Agent Pack, Vol. 1](https://store.kesslernity.com/l/copilot-agent-pack-vol-1?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=scheduled_prompts_a) is built for that gap. $29, one-time.
+Copilot Agent Pack, Vol. 1 is built for that gap; it is sold inside [System 1: Rollout & Adoption](https://store.kesslernity.com/l/system-1-rollout-adoption?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=system1_scheduled_prompts_a). $299, one-time, organisation licence.
 
 ---
 

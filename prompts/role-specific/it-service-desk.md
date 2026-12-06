@@ -393,7 +393,7 @@ Compile as context for my report. Authoritative SLA metrics come from the ITSM a
 
 ---
 
-Optional, paid: if these prompts have landed and the question is now which IT work should stay a prompt, which deserves an agent, and which should never run unattended, the [IT AI Stack](https://store.kesslernity.com/l/it-ai-stack?utm_source=github&utm_medium=category_page&utm_campaign=prompts_repo&utm_content=it_ai_stack_category_it_service_desk), $29, sorts 100 IT activities into five operating modes. I am the author and the seller.
+Optional, paid: if these prompts have landed and the question is now which IT work should stay a prompt, which deserves an agent, and which should never run unattended, the [Departmental Pack](https://store.kesslernity.com/l/departmental-pack?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=departmental_pack_category_it_service_desk), $249, holds the IT AI Stack, which sorts 100 IT activities into five operating modes, with the four other departmental Stacks at organisation edition. I am the author and the seller.
 
 ---
 
