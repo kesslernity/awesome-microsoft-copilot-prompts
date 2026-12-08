@@ -597,3 +597,11 @@ Built by [Mathieu Kessler](https://linkedin.com/in/mathieukessler).
 ---
 
 Checked against Microsoft's own pages before publication. Since August 2026, three rival labs' models try to break every listing before I decide what ships. Misses, dated, with fixes: [kesslernity.com/what-broke](https://www.kesslernity.com/what-broke?utm_source=github&utm_medium=readme&utm_campaign=fail_line&utm_content=awesome-microsoft-copilot-prompts)
+
+---
+
+Free to use under this repository's license. No account, no email.
+
+Running Copilot inside one organization? Ready-made rollout, cost and agent-security kits: [kesslernity.com/store](https://www.kesslernity.com/store?utm_source=github&utm_medium=readme&utm_campaign=awesome-microsoft-copilot-prompts&utm_content=footer)
+
+Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.com/partners?utm_source=github&utm_medium=readme&utm_campaign=awesome-microsoft-copilot-prompts&utm_content=footer) licenses the kits for paid client work.
