@@ -570,7 +570,7 @@ This repo is free and stays free. If it's useful, here's the rest of the toolkit
 
 Same bar, a different runtime. Vendor-neutral is only worth saying if you have read more than one vendor's documentation.
 
-Independent and vendor-neutral. Not affiliated with Microsoft or Mistral AI.
+Independent. Not affiliated with Microsoft or Mistral AI.
 
 ## 🙏 Acknowledgments
 
