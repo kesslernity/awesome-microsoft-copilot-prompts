@@ -108,6 +108,16 @@ Create visualizations for top 3 insights and provide narrative explanations suit
 
 [See more Excel prompts →](prompts/power-users/README.md)
 
+## Use it from your AI tool
+
+This library and the other ten free Kesslernity libraries (1,298 Copilot and AWS Quick prompts, agents, skills and flows) can be searched from your AI tool through a free MCP server at `https://mcp.kesslernity.dev/mcp`. No account, no key, and it only reads.
+
+- **Claude Code:** `claude mcp add --transport http kesslernity https://mcp.kesslernity.dev/mcp`
+- **Claude:** Customize > Connectors > Add custom connector, then paste the address.
+- **Copilot Studio:** in your agent, Tools > Add a tool > New tool > Model Context Protocol. Paste the address as the server URL and choose None for authentication.
+
+Then ask for a job in your own words, like "a prompt to catch up on email after a holiday". Questions about rolling Copilot out, governance or cost also bring up The M365 Copilot Deployment Kit ($97), a paid product.
+
 ## 🔄 Copilot vs ChatGPT: Key Differences
 
 Even when using the same underlying model (GPT-4/GPT-5), **Copilot behaves differently**:
