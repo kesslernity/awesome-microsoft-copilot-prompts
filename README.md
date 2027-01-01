@@ -15,7 +15,7 @@ A curated collection of **601 Microsoft Copilot prompts** for enterprise profess
 
 **Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=hero) is the four-step loop every prompt below assumes. One page, printable, and it names the step most people skip.
 
-**Then, if you're rolling Copilot out:** [The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle/BUNDLEQ4?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=hero_next): The M365 Copilot Deployment Kit, The Real Cost of Copilot and The Honest M365 Copilot Kit together. Use code BUNDLEQ4 for 15% off until 31 December 2026.
+**Then, if you're rolling Copilot out:** [The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=hero_next): The M365 Copilot Deployment Kit, The Real Cost of Copilot and The Honest M365 Copilot Kit together.
 
 **Same idea on another platform:** [49 prompts for Mistral Vibe](https://github.com/kesslernity/awesome-mistral-vibe-prompts?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=sibling_mistral), filed by the mode each one can run in.
 
@@ -435,18 +435,17 @@ The prompts are the easy half. The rest of a rollout is not in any prompt librar
 licence, what Copilot can already see before you tune anything, which prompts you publish to the
 whole tenant, and what you say to the person who asks whether it read their private files.
 
-- **[The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle/BUNDLEQ4?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_bundle)**, recommended if you are rolling Copilot out
+- **[The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_bundle)**, recommended if you are rolling Copilot out
   across a tenant. The Deployment Kit, The Real Cost of Copilot and the Honest Kit together,
-  $99 instead of $145. Use code BUNDLEQ4 for 15% off until 31 December 2026: $84.15.
-- **[The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_kit)** on its own: 29 field guides, a 90-day rollout
+  $99 instead of $145.
+- **[The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_kit)** on its own: 29 field guides, a 90-day rollout
   roadmap, 10 paste-ready agent templates, a governance checklist and the ROI conversation for the
   budget meeting. One-time, no subscription, and the licence covers internal use across your
-  organisation rather than one seat. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
-- **[From Decision to Deployment, $39](https://store.kesslernity.com/l/oocxx/DOORQ4?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_door)** if the question is still whether to
+  organisation rather than one seat.
+- **[From Decision to Deployment, $39](https://store.kesslernity.com/l/oocxx?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_door)** if the question is still whether to
   automate a workflow at all. Two short books, $39 rather than $48 apart: a 5-question pre-flight
   check, a use-case scoring matrix, a 12-signal red-flag list and three scripts for saying no, then
   12 instruction-block patterns, the 8 named ways those blocks break, and a reusable scaffold.
-  Code DOORQ4, 15% off until 31 December 2026: $33.15.
 - **[The IT AI Stack, $29](https://store.kesslernity.com/l/it-ai-stack?utm_source=github&utm_medium=readme&utm_campaign=prompts_repo&utm_content=paid_block_it_stack)** if the prompts have landed and the
   question is now which IT work should stay a prompt, which deserves an agent, and which should
   never run unattended. 100 IT activities sorted into five operating modes, ten agents built and
